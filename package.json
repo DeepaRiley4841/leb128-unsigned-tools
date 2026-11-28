@@ -1,0 +1,17 @@
+{
+  "name": "leb128-unsigned-tools",
+  "version": "0.1.0",
+  "description": "Converts between unsigned LEB128 integers and their byte representations.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
